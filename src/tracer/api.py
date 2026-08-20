@@ -102,6 +102,7 @@ def fit(
     frontier, split = fit_frontier(X, y_teacher, targets,
                                    max_fit_labels=config.max_fit_labels,
                                    min_coverage=config.min_deploy_coverage,
+                                   seed=config.seed,
                                    log=log_fn, skip=config.skip_candidates)
 
     # Select best pipeline at target TA
